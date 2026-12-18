@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:fan-kobayashi-molnar-2026-remark-4-16:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "3dc0dad82555258d2335e6cf018a3272a48b76da",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3dc0dad82555258d2335e6cf018a3272a48b76da/D5/S3/Arith/Robin/Analytic/LcmPowerLemmaFifteen.lean"
+      },
+      "lineage": "collected:fan-kobayashi-molnar-2026-remark-4-16:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "fan-kobayashi-molnar-2026-remark-4-16",
+      "scope": "in_scope",
+      "statement": "For every real \\(\\kappa>1\\) and \\(y>\\sqrt{2}\\),\n\\begin{equation}\n F_\\kappa(y,2)<F_\\kappa(y^2/2,1).\n\\end{equation}\nIn particular, if \\(x,x'>1\\) and \\(F_\\kappa(x',2)=F_\\kappa(x,1)\\), then\n\\(x'<\\sqrt{2x}\\). Thus the bound in \\cite[Lemma~4.15]{FKM} holds for all\n\\(\\kappa>1\\) and \\(\\epsilon>0\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp layer bounds for the threshold conjecture of Fan, Kobayashi and Molnar",
+      "toolchain": null,
+      "version": 2,
+      "work": "fan-kobayashi-molnar-2026-remark-4-16"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:fan-kobayashi-molnar-2026-remark-4-16:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "3dc0dad82555258d2335e6cf018a3272a48b76da",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3dc0dad82555258d2335e6cf018a3272a48b76da/D5/S3/Arith/Robin/Analytic/LcmPowerLemmaFifteen.lean"
+      },
+      "lineage": "collected:fan-kobayashi-molnar-2026-remark-4-16:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "fan-kobayashi-molnar-2026-remark-4-16",
+      "scope": "in_scope",
+      "statement": "For every real \\(\\kappa>1\\), \\(a>1\\) and \\(\\epsilon>0\\),\n\\[\n x_a<(a x_1)^{1/a}.\n\\]\nThe constant \\(a\\) inside the root is optimal for fixed \\(\\kappa,a\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp layer bounds for the threshold conjecture of Fan, Kobayashi and Molnar",
+      "toolchain": null,
+      "version": 2,
+      "work": "fan-kobayashi-molnar-2026-remark-4-16"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:fan-kobayashi-molnar-2026-remark-4-16:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "3dc0dad82555258d2335e6cf018a3272a48b76da",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/3dc0dad82555258d2335e6cf018a3272a48b76da/D5/S3/Arith/Robin/Analytic/LcmPowerLemmaFifteen.lean"
+      },
+      "lineage": "collected:fan-kobayashi-molnar-2026-remark-4-16:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "fan-kobayashi-molnar-2026-remark-4-16",
+      "scope": "in_scope",
+      "statement": "Fix real \\(\\kappa>1\\). Define\n\\[\n Y=\\max\\{4,4^{1/(\\kappa-1)}\\},\\qquad\n X=\\exp\\!\\left(1+\\frac{\\kappa Y}{\\kappa-1}\\right).\n\\]\nFor every \\(\\epsilon>0\\) such that \\(x_1\\ge X\\), and every real\n\\(a\\ge2\\), we have \\(x_a>x_1^{1/a}\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp layer bounds for the threshold conjecture of Fan, Kobayashi and Molnar",
+      "toolchain": null,
+      "version": 2,
+      "work": "fan-kobayashi-molnar-2026-remark-4-16"
+    }
+  ]
+}

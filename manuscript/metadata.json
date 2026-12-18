@@ -1,0 +1,18 @@
+{
+  "id": "fan-kobayashi-molnar-2026-remark-4-16",
+  "revision": 2,
+  "problem_ids": [
+    "fan-kobayashi-molnar-2026-remark-4-16",
+    "fan-kobayashi-molnar-2026-remark-5-5"
+  ],
+  "topic": "Sharp upper and eventual uniform lower bounds for LCM-power thresholds",
+  "title": "Sharp layer bounds for the threshold conjecture of Fan, Kobayashi and Molnar",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We prove the conjecture in Remark 4.16 (p. 29 of arXiv:2511.02106v1) of Fan, Kobayashi and Molnar by strict logarithmic concavity of (1+t)^κ−t^κ: their thresholds satisfy x₂<√(2x₁) for every real κ>1 and ε>0. More generally, xₐ<(a x₁)^(1/a) for every real a>1, with asymptotically optimal constant. The same normalization proves the eventual lower bound xₐ>x₁^(1/a) uniformly in real a≥2 for fixed κ>1, answering Remark 5.5. An example at κ=3/2 shows why the qualification eventual matters.",
+  "summary": "The pinned lemma415_core, lemma415_F and lemma415 declarations establish the power inequality, comparison and first two threshold bound. The layer_boundary_uniform declaration proves the eventual lower bound for all integer indices. The written proofs establish the general real-index upper and eventual lower bounds and the counterexample at κ=3/2.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/3dc0dad82555258d2335e6cf018a3272a48b76da/D5/S3/Arith/Robin/Analytic/LcmPowerLemmaFifteen.lean"
+}
